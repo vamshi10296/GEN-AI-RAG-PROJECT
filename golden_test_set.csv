@@ -1,0 +1,17 @@
+id,question,should_refuse,reference_answer,reference_page,evidence_anchor,required_patterns
+Q01,"On a Sunday evening, what time do the hostel gates shut?",false,The gates close at 11:30 pm on Sunday.,1,11:30 pm on Saturdays and Sundays,"[""\\b(11:30\\s*p\\.?m\\.?|23:30)\\b""]"
+Q02,My warden issued me a temporary room key. How long can I keep it?,false,The temporary key is issued for 24 hours.,2,temporary key for 24 hours,"[""\\b(24|twenty.four)\\s*(hours?|hrs?)\\b|\\bone day\\b""]"
+Q03,I'm leaving before breakfast for an approved event. By when must I put my details in the mess register?,false,By 8:00 pm on the previous day.,3,by 8:00 pm on the previous day,"[""\\b(8(:00)?\\s*p\\.?m\\.?|20:00)\\b"", ""(previous|prior|preceding) (day|evening)|(?:day|night|evening) before""]"
+Q04,Where do I sign back in when I return from overnight leave?,false,Sign the return register at the security desk.,4,sign the return register at the security desk,"[""security desk""]"
+Q05,My family wants to see me at the hostel. How many visitors may I host at once?,false,Up to two visitors at a time.,5,up to two visitors at a time,"[""\\b(two|2)\\b""]"
+Q06,We've booked the study room. How long after the start can we still collect the key?,false,Within 10 minutes of the start time.,6,within 10 minutes of the booked start time,"[""\\b(10|ten)\\s*(minutes?|mins?)\\b""]"
+Q07,Which day and time can I exchange my used sheet and pillowcase?,false,On Wednesday between 4:00 pm and 6:00 pm.,7,on Wednesday between 4:00 pm and 6:00 pm,"[""wednesday"", ""\\b(4(:00)?|16:00)\\b"", ""\\b(6(:00)?\\s*p\\.?m\\.?|18:00)\\b""]"
+Q08,When will the maintenance desk post a status update on my ticket?,false,Within two working days.,8,within two working days,"[""\\b(two|2)\\s+(working|business)\\s+days?""]"
+Q09,"I have a phone, a laptop and a tablet. How many devices can I register on hostel Wi-Fi?",false,A resident may register two devices.,9,may register two devices,"[""\\b(two|2)\\b""]"
+Q10,How far in advance should I submit my hostel checkout form?,false,At least three working days before departure.,10,at least three working days before your departure,"[""\\b(three|3)\\s+(working|business)\\s+days?""]"
+Q11,Is there a deadline for collecting a parcel at reception each day?,false,Collect the parcel by 6:00 pm.,5,reception counter between 10:00 am and 6:00 pm,"[""\\b(6(:00)?\\s*p\\.?m\\.?|18:00)\\b""]"
+Q12,At what time do I need to give the borrowed table-tennis set back?,false,By 8:30 pm on the same day.,9,by 8:30 pm on the same day,"[""\\b(8:30\\s*p\\.?m\\.?|20:30)\\b""]"
+Q13,What is the fee in rupees for replacing a lost room key?,true,,,,[]
+Q14,What is the Wi-Fi download speed in Mbps?,true,,,,[]
+Q15,What is the hostel's postal PIN code for deliveries?,true,,,,[]
+Q16,Which bus number runs from the hostel to the airport?,true,,,,[]

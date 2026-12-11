@@ -1,0 +1,8 @@
+.venv/
+.rag-venv/
+.models/
+.work/
+__pycache__/
+*.pyc
+run-*.log
+.DS_Store
